@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T15:30:33 IST" name="Suite" finished-at="2026-02-05T15:30:57 IST" duration-ms="24638">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T15:30:33 IST" name="Edge" finished-at="2026-02-05T15:30:50 IST" duration-ms="16848">
+      <class name="multiplebrowsertesting.crossbrowsertest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:multiplebrowsertesting.crossbrowsertest@66d18979]" started-at="2026-02-05T15:30:33 IST" name="setup" finished-at="2026-02-05T15:30:40 IST" duration-ms="7235" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="BrowserTest()[pri:0, instance:multiplebrowsertesting.crossbrowsertest@66d18979]" started-at="2026-02-05T15:30:40 IST" name="BrowserTest" finished-at="2026-02-05T15:30:45 IST" duration-ms="5023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:multiplebrowsertesting.crossbrowsertest@66d18979]" started-at="2026-02-05T15:30:45 IST" name="teardown" finished-at="2026-02-05T15:30:50 IST" duration-ms="4379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- multiplebrowsertesting.crossbrowsertest -->
+    </test> <!-- Edge -->
+    <test started-at="2026-02-05T15:30:33 IST" name="chrome" finished-at="2026-02-05T15:30:51 IST" duration-ms="18777">
+      <class name="multiplebrowsertesting.crossbrowsertest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:multiplebrowsertesting.crossbrowsertest@198b6731]" started-at="2026-02-05T15:30:33 IST" name="setup" finished-at="2026-02-05T15:30:40 IST" duration-ms="7648" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="BrowserTest()[pri:0, instance:multiplebrowsertesting.crossbrowsertest@198b6731]" started-at="2026-02-05T15:30:40 IST" name="BrowserTest" finished-at="2026-02-05T15:30:46 IST" duration-ms="6020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:multiplebrowsertesting.crossbrowsertest@198b6731]" started-at="2026-02-05T15:30:46 IST" name="teardown" finished-at="2026-02-05T15:30:51 IST" duration-ms="5093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- multiplebrowsertesting.crossbrowsertest -->
+    </test> <!-- chrome -->
+    <test started-at="2026-02-05T15:30:33 IST" name="Firefox" finished-at="2026-02-05T15:30:57 IST" duration-ms="24638">
+      <class name="multiplebrowsertesting.crossbrowsertest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:multiplebrowsertesting.crossbrowsertest@305b7c14]" started-at="2026-02-05T15:30:33 IST" name="setup" finished-at="2026-02-05T15:30:50 IST" duration-ms="17778" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="BrowserTest()[pri:0, instance:multiplebrowsertesting.crossbrowsertest@305b7c14]" started-at="2026-02-05T15:30:50 IST" name="BrowserTest" finished-at="2026-02-05T15:30:55 IST" duration-ms="4514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:multiplebrowsertesting.crossbrowsertest@305b7c14]" started-at="2026-02-05T15:30:55 IST" name="teardown" finished-at="2026-02-05T15:30:57 IST" duration-ms="2322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- multiplebrowsertesting.crossbrowsertest -->
+    </test> <!-- Firefox -->
+  </suite> <!-- Suite -->
+</testng-results>
